@@ -1,0 +1,10 @@
+.vs/
+*64/
+Project 3/*64/
+*.user
+*.suo
+*.tlog
+*.ipch
+*.exe
+*.pdb
+*.obj
